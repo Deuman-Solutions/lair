@@ -1,0 +1,11 @@
+/* El encabezado es fijo: evita que tape el destino de los enlaces internos. */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
