@@ -221,3 +221,18 @@ __marimo__/
 
 # Material de trabajo, no se publica
 design/
+
+# Dependencias de Node (herramientas para generar el CSS)
+node_modules/
+
+# Vercel: vínculo del proyecto (CLI) y variables de entorno descargadas
+.vercel/
+.env*.local
+
+# Temporales del script que genera el CSS (tailwind/build.js)
+tailwind/.tmp-*
+
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

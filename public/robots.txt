@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cuando exista el dominio, agrega aquí la línea del sitemap, por ejemplo:
+# Sitemap: https://www.tudominio.cl/sitemap.xml

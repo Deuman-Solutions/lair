@@ -1,0 +1,15 @@
+{
+  "name": "lair-sitio",
+  "private": true,
+  "description": "Herramientas para generar el CSS del sitio. El sitio en sí es HTML estático.",
+  "scripts": {
+    "build:css": "node tailwind/build.js",
+    "dev": "serve public -l 8080"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "0.1.1",
+    "@tailwindcss/forms": "0.5.10",
+    "serve": "14.2.8",
+    "tailwindcss": "3.4.17"
+  }
+}
