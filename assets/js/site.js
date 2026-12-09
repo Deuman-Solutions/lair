@@ -1,7 +1,7 @@
 // Datos de contacto usados por los formularios y el cotizador.
 // Si cambian, actualiza también los enlaces de los .html (buscar y reemplazar).
 const LAIR = {
-  whatsapp: '56974442841', // solo dígitos, con código de país
+  whatsapp: '56999999999', // solo dígitos, con código de país
   email: 'contacto@laircarpinteria.cl',
 
   openWhatsApp(message, feedbackEl) {

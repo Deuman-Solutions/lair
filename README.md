@@ -7,6 +7,7 @@ Sitio de descubrimiento para el taller LAIR Carpintería de Autor. Es un sitio e
 ```
 ├── index.html               Inicio
 ├── muebles-a-medida.html    Catálogo y cotizador
+├── melamina-y-otros.html    Línea accesible (melamina, MDF, terciado) y su cotizador
 ├── restauracion.html        Restauración de muebles antiguos
 ├── assets/                  Archivos que usa el sitio
 │   ├── css/                 Estilos
@@ -17,6 +18,7 @@ Sitio de descubrimiento para el taller LAIR Carpintería de Autor. Es un sitio e
     ├── logo-final.png       Logo original
     ├── favicon-original.svg
     ├── fotos-sin-usar/
+    ├── fotos-originales/    Fotos originales de trabajos entregados (versión web en assets/img)
     └── stitch-mockup/       Mockup original de Stitch
 ```
 
